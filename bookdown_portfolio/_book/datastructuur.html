@@ -58,6 +58,28 @@
   
   div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 </style>
+<style type="text/css">
+/* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}
+</style>
 
 </head>
 
@@ -113,11 +135,8 @@
 <li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html"><i class="fa fa-check"></i>R-packages</a>
 <ul>
 <li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#mijn-uitgevoerde-r-package-studenttools"><i class="fa fa-check"></i>Mijn uitgevoerde R-package ‘studenttools’</a></li>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#r-scripten-met-functies"><i class="fa fa-check"></i>R scripten met functies</a>
-<ul>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#bereken_gemiddelde"><i class="fa fa-check"></i>bereken_gemiddelde</a></li>
-</ul></li>
-<li class="chapter" data-level="0.1" data-path="r-packages.html"><a href="r-packages.html#github"><i class="fa fa-check"></i><b>0.1</b> Github</a></li>
+<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#r-scripten-met-functies"><i class="fa fa-check"></i>R scripten met functies</a></li>
+<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#github"><i class="fa fa-check"></i>Github</a></li>
 </ul></li>
 <li class="chapter" data-level="" data-path="bronvermelding.html"><a href="bronvermelding.html"><i class="fa fa-check"></i>Bronvermelding</a></li>
 </ul>
@@ -178,76 +197,77 @@ Figure 3: Screenschot van de dir tree van mijn bookdown.
 </div>
 <p>Hierboven in figuur 3 zie je de structuur van mijn bookdown. Ik heb ervoor gekozen om de Rmd bestanden zo te noemen dat ze netjes op volgoorde staan en heb verschillende mapen aangemaakt voor foto’s en data. Ook een README staat in deze hoofdmap. Het is wel een beetje moeilijk om je bookdown helemaal via de regels van Guerilla Analytics te maken. Er zijn namelijk voor je portfolio verschillende opdrachten, waar je officieel verschillende projecten voor moet aanmaken, die je moet doen. Ook kan je niet zomaar alle Rmd bestanden in 1 map zetten, omdat ze in de hoofdfolder moeten staan voor je bookdown. Maar ik heb het zo overzichtelijk mogenlijk gedaan.</p>
 <pre><code>##  [1] &quot;# Portfolio&quot;                                                                                         
-##  [2] &quot;Project: Portfolio&quot;                                                                                  
-##  [3] &quot;Cursus: DSFB2&quot;                                                                                       
-##  [4] &quot;Docenten: Bas van Gestel, Chris van Oevelen, René van der Ploeg en Michael Liem&quot;                     
-##  [5] &quot;&quot;                                                                                                    
-##  [6] &quot;PROJECTSTRUCTUUR&quot;                                                                                    
-##  [7] &quot;&quot;                                                                                                    
-##  [8] &quot;De projectmap is als volgt georganiseerd (zie ook 04-data-management.Rmd):&quot;                          
-##  [9] &quot;&quot;                                                                                                    
-## [10] &quot;bookdown_portfolio/&quot;                                                                                 
-## [11] &quot;│&quot;                                                                                                   
-## [12] &quot;├── 01-CV.Rmd&quot;                                                                                       
-## [13] &quot;├── 02-future-goals.Rmd&quot;                                                                             
-## [14] &quot;├── 03-vrijeopdr.Rmd&quot;                                                                                
-## [15] &quot;├── 04-data-management.Rmd&quot;                                                                          
-## [16] &quot;├── 05-reproducible-science.Rmd&quot;                                                                     
-## [17] &quot;├── 06-R-package.Rmd&quot;                                                                                
-## [18] &quot;├── 07-bronvermelding.Rmd&quot;                                                                           
-## [19] &quot;│&quot;                                                                                                   
-## [20] &quot;├── images/&quot;                                                                                         
-## [21] &quot;│   ├── dir_tree_opdr3a.png&quot;                                                                         
-## [22] &quot;│   ├── portfolio_dirtree2.png&quot;                                                                      
-## [23] &quot;│   ├── profielfoto.jpg&quot;                                                                             
-## [24] &quot;│   └── README_screenshot_opdr3a.png&quot;                                                                
-## [25] &quot;│&quot;                                                                                                   
-## [26] &quot;├── index.Rmd&quot;                                                                                       
-## [27] &quot;├── packages.bib&quot;                                                                                    
-## [28] &quot;├── bookdown.Rproj&quot;                                                                                  
-## [29] &quot;├── _bookdown.yml&quot;                                                                                   
-## [30] &quot;├── _output.yml&quot;                                                                                     
-## [31] &quot;└── _book/&quot;                                                                                          
-## [32] &quot;&quot;                                                                                                    
-## [33] &quot;INHOUD VAN HET PORTFOLIO&quot;                                                                            
-## [34] &quot;&quot;                                                                                                    
-## [35] &quot;Het portfolio bestaat uit de volgende onderdelen:&quot;                                                   
-## [36] &quot;&quot;                                                                                                    
-## [37] &quot;01-CV.Rmd -)                   Curriculum vitae&quot;                                                     
-## [38] &quot;02-future-goals.Rmd -)         toekomstige doelen en ambities&quot;                                       
-## [39] &quot;03-vrijeopdr.Rmd -)            Vrije opdracht&quot;                                                       
-## [40] &quot;04-data-management.Rmd -)      Opdracht over datamanagement&quot;                                         
-## [41] &quot;05-reproducible-science.Rmd -) Opdracht over reproduceerbare wetenschap&quot;                             
-## [42] &quot;06-R-package.Rmd -)            Opdracht over R-packages&quot;                                             
-## [43] &quot;07-bronvermelding.Rmd -)       Bronnen en literatuur&quot;                                                
-## [44] &quot;&quot;                                                                                                    
-## [45] &quot;BESTANDSBESCHRIJVINGEN&quot;                                                                              
-## [46] &quot;&quot;                                                                                                    
-## [47] &quot;R Markdown-bestanden (.Rmd): bevatten de hoofdstukken en inhoud van het portfolio.&quot;                  
-## [48] &quot;index.Rmd: bevat de introductie en vormt het startpunt van het Bookdown-project.&quot;                    
-## [49] &quot;images/: bevat afbeeldingen die in het portfolio worden gebruikt.&quot;                                   
-## [50] &quot;packages.bib: bevat bibliografische referenties.&quot;                                                    
-## [51] &quot;_bookdown.yml: bevat de configuratie en volgorde van de hoofdstukken.&quot;                               
-## [52] &quot;_output.yml: bevat de instellingen voor de uitvoer van het boek.&quot;                                    
-## [53] &quot;bookdown.Rproj: het RStudio-projectbestand.&quot;                                                         
-## [54] &quot;_book/: bevat de gegenereerde HTML-versie van het portfolio.&quot;                                        
-## [55] &quot;&quot;                                                                                                    
-## [56] &quot;HET PORTFOLIO RENDEREN&quot;                                                                              
-## [57] &quot;&quot;                                                                                                    
-## [58] &quot;Het project kan worden geopend in RStudio door bookdown.Rproj te openen.&quot;                            
-## [59] &quot;Om het volledige portfolio opnieuw te genereren, gebruik je in de R-console: bookdown::render_book()&quot;
-## [60] &quot;Bookdown genereert vervolgens de HTML-bestanden in de map _book/.&quot;                                   
-## [61] &quot;&quot;                                                                                                    
-## [62] &quot;GEBRUIKTE TECHNOLOGIEN&quot;                                                                              
-## [63] &quot;&quot;                                                                                                    
-## [64] &quot;- R&quot;                                                                                                 
-## [65] &quot;- RStudio&quot;                                                                                           
-## [66] &quot;- R Markdown&quot;                                                                                        
-## [67] &quot;- Bookdown&quot;                                                                                          
-## [68] &quot;- Git (voor versiebeheer)&quot;                                                                           
-## [69] &quot;&quot;                                                                                                    
-## [70] &quot;Dit portfolio is gemaakt als onderdeel van de cursus Biology 2.&quot;                                     
-## [71] &quot;&quot;</code></pre>
+##  [2] &quot;&quot;                                                                                                    
+##  [3] &quot;- Project: Portfolio&quot;                                                                                
+##  [4] &quot;- Cursus: DSFB2&quot;                                                                                     
+##  [5] &quot;- Docenten: Bas van Gestel, Chris van Oevelen, René van der Ploeg en Michael Liem&quot;                   
+##  [6] &quot;&quot;                                                                                                    
+##  [7] &quot;*PROJECTSTRUCTUUR*&quot;                                                                                  
+##  [8] &quot;&quot;                                                                                                    
+##  [9] &quot;De projectmap is als volgt georganiseerd (zie ook 04-data-management.Rmd):&quot;                          
+## [10] &quot;&quot;                                                                                                    
+## [11] &quot;bookdown_portfolio/&quot;                                                                                 
+## [12] &quot;│&quot;                                                                                                   
+## [13] &quot;├── 01-CV.Rmd&quot;                                                                                       
+## [14] &quot;├── 02-future-goals.Rmd&quot;                                                                             
+## [15] &quot;├── 03-vrijeopdr.Rmd&quot;                                                                                
+## [16] &quot;├── 04-data-management.Rmd&quot;                                                                          
+## [17] &quot;├── 05-reproducible-science.Rmd&quot;                                                                     
+## [18] &quot;├── 06-R-package.Rmd&quot;                                                                                
+## [19] &quot;├── 07-bronvermelding.Rmd&quot;                                                                           
+## [20] &quot;│&quot;                                                                                                   
+## [21] &quot;├── images/&quot;                                                                                         
+## [22] &quot;│   ├── dir_tree_opdr3a.png&quot;                                                                         
+## [23] &quot;│   ├── portfolio_dirtree2.png&quot;                                                                      
+## [24] &quot;│   ├── profielfoto.jpg&quot;                                                                             
+## [25] &quot;│   └── README_screenshot_opdr3a.png&quot;                                                                
+## [26] &quot;│&quot;                                                                                                   
+## [27] &quot;├── index.Rmd&quot;                                                                                       
+## [28] &quot;├── packages.bib&quot;                                                                                    
+## [29] &quot;├── bookdown.Rproj&quot;                                                                                  
+## [30] &quot;├── _bookdown.yml&quot;                                                                                   
+## [31] &quot;├── _output.yml&quot;                                                                                     
+## [32] &quot;└── _book/&quot;                                                                                          
+## [33] &quot;&quot;                                                                                                    
+## [34] &quot;*INHOUD VAN HET PORTFOLIO*&quot;                                                                          
+## [35] &quot;&quot;                                                                                                    
+## [36] &quot;Het portfolio bestaat uit de volgende onderdelen:&quot;                                                   
+## [37] &quot;&quot;                                                                                                    
+## [38] &quot;- 01-CV.Rmd -)                   Curriculum vitae&quot;                                                   
+## [39] &quot;- 02-future-goals.Rmd -)         toekomstige doelen en ambities&quot;                                     
+## [40] &quot;- 03-vrijeopdr.Rmd -)            Vrije opdracht&quot;                                                     
+## [41] &quot;- 04-data-management.Rmd -)      Opdracht over datamanagement&quot;                                       
+## [42] &quot;- 05-reproducible-science.Rmd -) Opdracht over reproduceerbare wetenschap&quot;                           
+## [43] &quot;- 06-R-package.Rmd -)            Opdracht over R-packages&quot;                                           
+## [44] &quot;- 07-bronvermelding.Rmd -)       Bronnen en literatuur&quot;                                              
+## [45] &quot;&quot;                                                                                                    
+## [46] &quot;*BESTANDSBESCHRIJVINGEN*&quot;                                                                            
+## [47] &quot;&quot;                                                                                                    
+## [48] &quot;- R Markdown-bestanden (.Rmd): bevatten de hoofdstukken en inhoud van het portfolio.&quot;                
+## [49] &quot;- index.Rmd: bevat de introductie en vormt het startpunt van het Bookdown-project.&quot;                  
+## [50] &quot;- images/: bevat afbeeldingen die in het portfolio worden gebruikt.&quot;                                 
+## [51] &quot;- packages.bib: bevat bibliografische referenties.&quot;                                                  
+## [52] &quot;- _bookdown.yml: bevat de configuratie en volgorde van de hoofdstukken.&quot;                             
+## [53] &quot;- _output.yml: bevat de instellingen voor de uitvoer van het boek.&quot;                                  
+## [54] &quot;- bookdown.Rproj: het RStudio-projectbestand.&quot;                                                       
+## [55] &quot;- _book/: bevat de gegenereerde HTML-versie van het portfolio.&quot;                                      
+## [56] &quot;&quot;                                                                                                    
+## [57] &quot;*HET PORTFOLIO RENDEREN*&quot;                                                                            
+## [58] &quot;&quot;                                                                                                    
+## [59] &quot;Het project kan worden geopend in RStudio door bookdown.Rproj te openen.&quot;                            
+## [60] &quot;Om het volledige portfolio opnieuw te genereren, gebruik je in de R-console: bookdown::render_book()&quot;
+## [61] &quot;Bookdown genereert vervolgens de HTML-bestanden in de map _book/.&quot;                                   
+## [62] &quot;&quot;                                                                                                    
+## [63] &quot;*GEBRUIKTE TECHNOLOGIEN*&quot;                                                                            
+## [64] &quot;&quot;                                                                                                    
+## [65] &quot;- R&quot;                                                                                                 
+## [66] &quot;- RStudio&quot;                                                                                           
+## [67] &quot;- R Markdown&quot;                                                                                        
+## [68] &quot;- Bookdown&quot;                                                                                          
+## [69] &quot;- Git (voor versiebeheer)&quot;                                                                           
+## [70] &quot;&quot;                                                                                                    
+## [71] &quot;Dit portfolio is gemaakt als onderdeel van de cursus Biology 2.&quot;                                     
+## [72] &quot;&quot;</code></pre>
 <p>Hierboven is de readme te zien voor mijn portfolio, met de uitleg over waar de data en Rmd bestanden staan.</p>
 
 </div>
