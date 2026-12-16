@@ -1,0 +1,132 @@
+# Covid report {-}
+
+Hieronder zie je een werkend geparametrizeerde Rmarkdown bestand in een filmpje met wat uitleg. Onder het filmpje zie je het daadwerkelijke bestand als je die wil doornemen. 
+
+<video width="100%" controls>
+  <source src="videos/portfolio_datascience_anoukleendertse.mp4" type="video/mp4">
+</video>
+
+
+In dit rapport worden de COVID-19-gevallen en 
+sterfgevallen onderzocht voor een geselecteerd land,
+jaar en periode/maand.
+
+Dit rapport toont de COVID-19-gevallen en sterfgevallen in 
+`r params$land` gedurende het jaar `r params$jaar`.
+
+De geselecteerde maanden zijn: 
+`r paste(params$maanden, collapse = ", ")`.
+
+```{r, pakages}
+
+# Packages laden
+library(tidyverse)
+library(lubridate)
+```
+
+```{r, data ophalen}
+# COVID-19 dataset ophalen
+covid_data <- read.csv(
+  "https://opendata.ecdc.europa.eu/covid19/nationalcasedeath_eueea_daily_ei/csv",
+  fileEncoding = "UTF-8-BOM"
+)
+# Dit is ook de downloadmethode die het ECDC zelf op de website beschrijft
+# Eerste regels bekijken
+head(covid_data)
+
+# Kolomnamen bekijken
+colnames(covid_data)
+
+# Structuur van de dataset bekijken
+str(covid_data)
+```
+
+```{r, data filteren}
+# Data filteren op basis van parameters
+covid_filtered <- covid_data %>%
+  filter(
+    countriesAndTerritories == params$land,
+    year == params$jaar,
+    month %in% params$maanden
+  )
+
+# Datums omzetten
+covid_filtered$dateRep <- as.Date(
+  covid_filtered$dateRep,
+  format = "%d/%m/%Y"
+)
+
+# Data sorteren op datum
+covid_filtered <- covid_filtered %>%
+  arrange(dateRep)
+```
+
+```{r, van oud naar nieuw}
+# Data sorteren op datum
+covid_filtered$dateRep <- as.Date(
+  covid_filtered$dateRep,
+  format = "%d/%m/%Y"
+)
+
+covid_filtered <- covid_filtered %>%
+  arrange(dateRep)
+
+# Controleren welke maanden in de gefilterde data zitten
+sort(unique(covid_filtered$month))
+
+# Aantal rijen per maand
+table(covid_filtered$month)
+
+class(covid_filtered$dateRep)
+head(covid_filtered$dateRep)
+range(covid_filtered$dateRep)
+```
+
+```{r, lijngrafiek}
+# Grafiek aantal nieuwe COVID-19-gevallen
+ggplot(covid_filtered, aes(x = dateRep, y = cases)) +
+  geom_line(color = "steelblue", linewidth = 0.8) +
+  scale_x_date(
+    breaks = as.Date(paste0(
+      params$jaar, "-", sprintf("%02d", params$maanden), "-01"
+    )),
+    limits = c(
+      min(as.Date(paste0(
+        params$jaar, "-", sprintf("%02d", params$maanden), "-01"
+      ))),
+      max(covid_filtered$dateRep)
+    ),
+    date_labels = "%b"
+  ) +
+  labs(
+    title = paste("Nieuwe COVID-19-gevallen in", params$land),
+    x = "Datum",
+    y = "Aantal gevallen"
+  ) +
+  theme_minimal()
+```
+
+```{r, lijngrafiek2}
+# Grafiek aantal COVID-19-gerelateerde sterfgevallen
+ggplot(covid_filtered, aes(x = dateRep, y = deaths)) +
+  geom_line(color = "firebrick", linewidth = 0.8) +
+  scale_x_date(
+    breaks = as.Date(paste0(
+      params$jaar, "-", sprintf("%02d", params$maanden), "-01"
+    )),
+    limits = c(
+      min(as.Date(paste0(
+        params$jaar, "-", sprintf("%02d", params$maanden), "-01"
+      ))),
+      max(covid_filtered$dateRep)
+    ),
+    date_labels = "%b"
+  ) +
+  labs(
+    title = paste("COVID-19-gerelateerde sterfgevallen in", params$land),
+    x = "Datum",
+    y = "Aantal sterfgevallen"
+  ) +
+  theme_minimal()
+```
+

@@ -2,12 +2,14 @@
 author: "Anouk Leendertse"
 site: "bookdown::bookdown_site"
 bibliography: bibliography.bib
-output:
-  bookdown::gitbook: default
 link-citations: true
+params:
+  land: "Netherlands"
+  jaar: 2021
+  maanden: [ 1, 2, 3, 4, 5, 6 ]
 ---
 # Portfolio {-}
 
 Welkom bij mijn portfolio!
 In dit portfolio vind je meer informatie over mijn opleiding,
-vaardigheden en projecten.
+vaardigheden en projecten. Er staan in totaal 8 onderdelen in mijn portfolio. Ieder onderdeel laat een andere vaardigheid zien. Sommige delen, zoals mijn *cv*, *future* goals en *bronvermelding* zijn in het engels, omdat ik deze ook in de toekomst wil kunnen gebruiken en Engels een veelgebruikte taal is binnen dit vakgebied. De bronvermelding is ook in het Engels, omdat deze moet aansluiten bij mijn engelstalige project.

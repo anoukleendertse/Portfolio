@@ -29,16 +29,13 @@ library(vitae)
 
 ## About me {-}
 
-My name is Anouk Leendertse, and I am a third-year student of Biology and Medical Laboratory Research at the University of Applied Sciences Utrecht (Hogeschool Utrecht).
+My name is Anouk Leendertse, and I am a third-year Biology and Medical Laboratory Research student at Utrecht University of Applied Sciences, with a strong interest in *bioinformatics*, *genomics* and *medical diagnostics*. During my studies, I have gained experience in analysing biological data, working with R and using bioinformatics tools to investigate gene expression and genetic variation.
 
-Although my educational background is mainly in lab-biology, my main interest lies in data science and data analysis. I enjoy working with data, exploring patterns and using programming tools such as R to analyse and interpret information. I have done some work already in R.
+The Software Developer Bioinformatics position at GenDx particularly interests me because it combines biology, genetics and software development in a medical context. I am interested in how software can support genetic testing and diagnostics, and would like to further develop my programming skills while applying my biological knowledge in practice.
 
-I would like to work in a position where I can combine my background in biology with data science and healthcare. I am interested in opportunities within bioinformatics, genomics or healthcare data science, for example at a research institute, university, hospital or biotechnology company. A management function is also something I am interested in and would like to further explore.
-I would enjoy working with large datasets and using programming languages such as R and Python to gain new insights into biological processes and human health.
+During my third year, I started working on a larger project: the Project MinE ALS Genomic Variant Database. Together with another student, I was given an existing pipeline and code that we had to modify and improve. This required me to work independently and learn new tools and techniques. Although this project was completely new to me, I was able to quickly understand the existing workflow and contribute to its improvement. 
 
-Alongside my studies, I have gained several years of work experience in retail. These experiences have helped me develop strong communication skills, a sense of responsibility and the ability to work effectively in a team.
-
-I am eager to further develop my skills in data science and gain practical experience in this field.
+This experience has shown me that I can adapt to new challenges and learn unfamiliar techniques. Although software development would be a new direction for me, I find the combination of biology and software development very interesting and would be eager to give it a try. I am motivated to learn what is needed and further develop my technical skills.
 
 ## Education {-}
 
@@ -56,7 +53,8 @@ knitr::kable(education)
 
 ```{r, leidsche rijn college}
 education2 <- tibble::tribble(
-  ~Year, ~Institution, ~Location,
+  ~Degree, ~Year, ~Institution, ~Location,
+  "Havo diploma (N&G en N&T)",
   "2019 - 2024",
   "Leidsche Rijn College",
   "Utrecht, The Netherlands"

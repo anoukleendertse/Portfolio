@@ -1,9 +1,11 @@
 # Bronvermelding {-}
 
-ALS is a complex neurodegenerative disease with a very strong genetic component. More than 40 genes have been linked to ALS (C9orf72, SOD1, TARDBP and FUS amongst them). Both rare and common variants can contribute to the disease, so genetic data is very useful in the study of ALS [@nijsGeneticsAmyotrophicLateral2024].
+ALS is a complex neurodegenerative disease with a very strong genetic component. More than 40 genes have been linked to ALS (C9orf72, SOD1, TARDBP and FUS are the most common). Both rare and common variants can contribute to the disease, so genetic data is very useful in the study of ALS [@nijsGeneticsAmyotrophicLateral2024].
 
 Project MinE is a large-scale research project that investigates the genetic causes of ALS by sequencing the entire genomes of ALS patients and healthy control participants [@projectminealssequencingconsortiumProjectMinEStudy2018]. The Project MinE databrowser makes the collected genetic data, including genetic variants and related information, available to researchers and the public [@vanderspekProjectMinEDatabrowser2019]. The large amount of genetic data available is a challenge to navigate. There have been over 1,000 ALS-related genetic variants published and studied to date, showing the complexity and diversity of the data [@mccannCharacterisingGeneticLandscape2023]. Studies have also investigated the geographical distribution of ALS genes, showing that some populations are less represented in genetic research [@garcia-parraGeographicDistributionAmyotrophic2026].
 
 This project builds on the Project MinE ALS Variant Database Assistant by developing a chatbot that makes exploring ALS-related genetic variant data easier and more accessible. Users no longer need to write database queries or manually search through the data. Instead, they can simply ask questions in everyday language. The chatbot processes the question, selects the appropriate tools, retrieves the relevant database information and provides a clear answer in natural language.
 
 The chatbot is written in R and relies on Ollama for language model integration, MCP for communication with external tools, and SQLite for querying the database. It has a pipeline which can handle a lot of different types of questions because of the smart agentic and dual route. The overall purpose is to provide easier access to the ALS-database. All this in order to better understand the genetic basis of the disease. It's a research support tool and not a diagnostic tool in any way.
+
+## Referenties {-}

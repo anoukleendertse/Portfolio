@@ -11,5 +11,6 @@ rmd_files:
   - 04-data-management.Rmd
   - 05-reproducible-science.Rmd
   - 06-R-package.Rmd
-  - 07-bronvermelding.Rmd
+  - 07-covid-report.Rmd
+  - 08-bronvermelding.Rmd
 

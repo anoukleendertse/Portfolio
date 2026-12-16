@@ -29,7 +29,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black" />
   
   
-<link rel="prev" href="r-packages.html"/>
+<link rel="prev" href="covid-report.html"/>
 
 <script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
@@ -138,7 +138,11 @@ div.csl-indent {
 <li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#r-scripten-met-functies"><i class="fa fa-check"></i>R scripten met functies</a></li>
 <li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#github"><i class="fa fa-check"></i>Github</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="bronvermelding.html"><a href="bronvermelding.html"><i class="fa fa-check"></i>Bronvermelding</a></li>
+<li class="chapter" data-level="" data-path="covid-report.html"><a href="covid-report.html"><i class="fa fa-check"></i>Covid report</a></li>
+<li class="chapter" data-level="" data-path="bronvermelding.html"><a href="bronvermelding.html"><i class="fa fa-check"></i>Bronvermelding</a>
+<ul>
+<li class="chapter" data-level="" data-path="bronvermelding.html"><a href="bronvermelding.html#referenties"><i class="fa fa-check"></i>Referenties</a></li>
+</ul></li>
 </ul>
 
       </nav>
@@ -158,30 +162,13 @@ div.csl-indent {
             <section class="normal" id="section-">
 <div id="bronvermelding" class="section level1 unnumbered hasAnchor">
 <h1>Bronvermelding<a href="bronvermelding.html#bronvermelding" class="anchor-section" aria-label="Anchor link to header"></a></h1>
-<p>ALS is a complex neurodegenerative disease with a very strong genetic component. More than 40 genes have been linked to ALS (C9orf72, SOD1, TARDBP and FUS amongst them). Both rare and common variants can contribute to the disease, so genetic data is very useful in the study of ALS <span class="citation">(<a href="#ref-nijsGeneticsAmyotrophicLateral2024">Nijs and Van Damme 2024</a>)</span>.</p>
-<p>Project MinE is a large-scale research project that investigates the genetic causes of ALS by sequencing the entire genomes of ALS patients and healthy control participants <span class="citation">(<a href="#ref-projectminealssequencingconsortiumProjectMinEStudy2018">Project MinE ALS Sequencing Consortium 2018</a>)</span>. The Project MinE databrowser makes the collected genetic data, including genetic variants and related information, available to researchers and the public <span class="citation">(<a href="#ref-vanderspekProjectMinEDatabrowser2019"><span class="nocase">van der Spek et al.</span> 2019</a>)</span>. The large amount of genetic data available is a challenge to navigate. There have been over 1,000 ALS-related genetic variants published and studied to date, showing the complexity and diversity of the data <span class="citation">(<a href="#ref-mccannCharacterisingGeneticLandscape2023">McCann et al. 2023</a>)</span>. Studies have also investigated the geographical distribution of ALS genes, showing that some populations are less represented in genetic research. <span class="citation">(<a href="#ref-garcia-parraGeographicDistributionAmyotrophic2026">García-Parra et al. 2026</a>)</span>.</p>
+<p>ALS is a complex neurodegenerative disease with a very strong genetic component. More than 40 genes have been linked to ALS (C9orf72, SOD1, TARDBP and FUS are the most common). Both rare and common variants can contribute to the disease, so genetic data is very useful in the study of ALS <span class="citation">(<a href="bronvermelding.html#ref-nijsGeneticsAmyotrophicLateral2024">Nijs and Van Damme 2024</a>)</span>.</p>
+<p>Project MinE is a large-scale research project that investigates the genetic causes of ALS by sequencing the entire genomes of ALS patients and healthy control participants <span class="citation">(<a href="bronvermelding.html#ref-projectminealssequencingconsortiumProjectMinEStudy2018">Project MinE ALS Sequencing Consortium 2018</a>)</span>. The Project MinE databrowser makes the collected genetic data, including genetic variants and related information, available to researchers and the public <span class="citation">(<a href="bronvermelding.html#ref-vanderspekProjectMinEDatabrowser2019"><span class="nocase">van der Spek et al.</span> 2019</a>)</span>. The large amount of genetic data available is a challenge to navigate. There have been over 1,000 ALS-related genetic variants published and studied to date, showing the complexity and diversity of the data <span class="citation">(<a href="bronvermelding.html#ref-mccannCharacterisingGeneticLandscape2023">McCann et al. 2023</a>)</span>. Studies have also investigated the geographical distribution of ALS genes, showing that some populations are less represented in genetic research <span class="citation">(<a href="bronvermelding.html#ref-garcia-parraGeographicDistributionAmyotrophic2026">García-Parra et al. 2026</a>)</span>.</p>
 <p>This project builds on the Project MinE ALS Variant Database Assistant by developing a chatbot that makes exploring ALS-related genetic variant data easier and more accessible. Users no longer need to write database queries or manually search through the data. Instead, they can simply ask questions in everyday language. The chatbot processes the question, selects the appropriate tools, retrieves the relevant database information and provides a clear answer in natural language.</p>
 <p>The chatbot is written in R and relies on Ollama for language model integration, MCP for communication with external tools, and SQLite for querying the database. It has a pipeline which can handle a lot of different types of questions because of the smart agentic and dual route. The overall purpose is to provide easier access to the ALS-database. All this in order to better understand the genetic basis of the disease. It’s a research support tool and not a diagnostic tool in any way.</p>
+<div id="referenties" class="section level2 unnumbered hasAnchor">
+<h2>Referenties<a href="bronvermelding.html#referenties" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 
-<div id="refs" class="references csl-bib-body hanging-indent">
-<div class="csl-entry">
-García-Parra, Beliu, Josep M. Guiu, Mónica Povedano, and Pilar Modamio. 2026. <span>“Geographic Distribution of Amyotrophic Lateral Sclerosis-Related Genes: A Systematic Review.”</span> <em>Neurodegenerative Disease Management</em> 16 (4): 511–17. <a href="https://doi.org/10.1080/17582024.2025.2554382">https://doi.org/10.1080/17582024.2025.2554382</a>.
-</div>
-<div class="csl-entry">
-McCann, Emily P., Natalie Grima, Jennifer A. Fifita, et al. 2023. <span>“Characterising the <span>Genetic Landscape</span> of <span>Amyotrophic Lateral Sclerosis</span>: <span>A Catalogue</span> and <span>Assessment</span> of <span>Over</span> 1,000 <span>Published Genetic Variants</span>.”</span> <em>Journal of Neuromuscular Diseases</em> 10 (6): 1127–41. <a href="https://doi.org/10.3233/JND-230148">https://doi.org/10.3233/JND-230148</a>.
-</div>
-<div class="csl-entry">
-Nijs, Melissa, and Philip Van Damme. 2024. <span>“The Genetics of Amyotrophic Lateral Sclerosis.”</span> <em>Current Opinion in Neurology</em> 37 (5): 560–69. <a href="https://doi.org/10.1097/WCO.0000000000001294">https://doi.org/10.1097/WCO.0000000000001294</a>.
-</div>
-<div class="csl-entry">
-Project MinE ALS Sequencing Consortium. 2018. <span>“Project <span>MinE</span>: Study Design and Pilot Analyses of a Large-Scale Whole-Genome Sequencing Study in Amyotrophic Lateral Sclerosis.”</span> <em>European Journal of Human Genetics: EJHG</em> 26 (10): 1537–46. <a href="https://doi.org/10.1038/s41431-018-0177-4">https://doi.org/10.1038/s41431-018-0177-4</a>.
-</div>
-<div class="csl-entry">
-<span class="nocase">van der Spek, Rick A. A., Wouter van Rheenen, Sara L. Pulit, et al.</span> 2019. <span>“The Project <span>MinE</span> Databrowser: Bringing Large-Scale Whole-Genome Sequencing in <span>ALS</span> to Researchers and the Public.”</span> <em>Amyotrophic Lateral Sclerosis &amp; Frontotemporal Degeneration</em> 20 (5-6): 432–40. <a href="https://doi.org/10.1080/21678421.2019.1606244">https://doi.org/10.1080/21678421.2019.1606244</a>.
-</div>
-</div>
-</div>
-<h3>References</h3>
 <div id="refs" class="references csl-bib-body hanging-indent">
 <div id="ref-garcia-parraGeographicDistributionAmyotrophic2026" class="csl-entry">
 García-Parra, Beliu, Josep M. Guiu, Mónica Povedano, and Pilar Modamio. 2026. <span>“Geographic Distribution of Amyotrophic Lateral Sclerosis-Related Genes: A Systematic Review.”</span> <em>Neurodegenerative Disease Management</em> 16 (4): 511–17. <a href="https://doi.org/10.1080/17582024.2025.2554382">https://doi.org/10.1080/17582024.2025.2554382</a>.
@@ -199,12 +186,14 @@ Project MinE ALS Sequencing Consortium. 2018. <span>“Project <span>MinE</span>
 <span class="nocase">van der Spek, Rick A. A., Wouter van Rheenen, Sara L. Pulit, et al.</span> 2019. <span>“The Project <span>MinE</span> Databrowser: Bringing Large-Scale Whole-Genome Sequencing in <span>ALS</span> to Researchers and the Public.”</span> <em>Amyotrophic Lateral Sclerosis &amp; Frontotemporal Degeneration</em> 20 (5-6): 432–40. <a href="https://doi.org/10.1080/21678421.2019.1606244">https://doi.org/10.1080/21678421.2019.1606244</a>.
 </div>
 </div>
+</div>
+</div>
             </section>
 
           </div>
         </div>
       </div>
-<a href="r-packages.html" class="navigation navigation-prev navigation-unique" aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="covid-report.html" class="navigation navigation-prev navigation-unique" aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
 
     </div>
   </div>
