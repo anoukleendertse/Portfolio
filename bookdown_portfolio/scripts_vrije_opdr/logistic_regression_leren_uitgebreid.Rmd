@@ -1,0 +1,191 @@
+# logistic regression leren uitgebreid {-}
+
+
+```{r, data importeren}
+# 1. DATA IMPORT
+
+library(tidyverse)
+library(readxl)
+
+# Controleren vanuit welke map R zoekt
+getwd()
+
+# Ruwe dataset
+names(data)
+str(data)
+
+# Dataset importeren
+data <- read_excel("C:/Users/anouk/Documents/datascience/cursus_biology2/Portfolio/bookdown_portfolio/ruwe_data/dataset-uci.xlsx")
+View(data)
+
+# Bekijk de dataset
+head(data)
+str(data)
+summary(data)
+```
+
+Hier word de dataset geimporteerd en bekeken.
+
+```{r, data preprocessing}
+# 2. DATA PREPROCESSING
+
+# Maak de doelvariabele een factor
+data_model <- data %>%
+  mutate(
+    target = factor(`Gallstone Status`, levels = c(0, 1))
+  ) %>%
+  select(-`Gallstone Status`)
+
+# Categorische variabelen omzetten naar factoren
+data_model <- data_model %>%
+  mutate(
+    Gender = factor(Gender),
+    Comorbidity = factor(Comorbidity),
+    `Coronary Artery Disease (CAD)` = factor(`Coronary Artery Disease (CAD)`),
+    Hypothyroidism = factor(Hypothyroidism),
+    Hyperlipidemia = factor(Hyperlipidemia),
+    `Diabetes Mellitus (DM)` = factor(`Diabetes Mellitus (DM)`)
+  )
+
+# Controleer ontbrekende waarden
+colSums(is.na(data_model))
+
+# Controleer de doelvariabele
+table(data_model$target)
+```
+
+Hier controleren we de dataset voor verdere analyse.
+
+```{r, trainen}
+# 3. TRAIN / TEST SPLIT
+
+set.seed(123)
+
+# Verdeel de observaties per targetcategorie
+indices_per_class <- split(
+  seq_len(nrow(data_model)),
+  data_model$target
+)
+
+# Selecteer per categorie 80% voor de trainingsdata
+train_index <- unlist(
+  lapply(indices_per_class, function(x) {
+    sample(x, size = floor(0.8 * length(x)))
+  })
+)
+
+# Maak de trainings- en testdata
+train_data <- data_model[train_index, ]
+test_data <- data_model[-train_index, ]
+
+# Controleer de verdeling
+prop.table(table(train_data$target))
+prop.table(table(test_data$target))
+```
+
+Hier word het model 'LR' getraint. Er word gebruik gemaakt van Stratified sampling.
+
+```{r, LR model}
+# 4. LOGISTIC REGRESSION MODEL
+
+# 1. Controleer de categorische voorspellers
+table(train_data$Comorbidity, train_data$target)
+table(train_data$Hyperlipidemia, train_data$target)
+table(train_data$Gender, train_data$target)
+table(train_data$`Coronary Artery Disease (CAD)`, train_data$target)
+table(train_data$Hypothyroidism, train_data$target)
+table(train_data$`Diabetes Mellitus (DM)`, train_data$target)
+
+# 2. Controleer of het model geconvergeerd is
+model_all$converged
+
+# 3. Controleer mogelijke multicollineariteit
+numeric_data <- train_data %>%
+  select(where(is.numeric))
+
+cor_matrix <- cor(numeric_data)
+
+round(cor_matrix, 2)
+
+model_all <- glm(
+  target ~ .,
+  data = train_data,
+  family = binomial(link = "logit")
+)
+
+# Bekijk modelresultaten
+summary(model_all)
+```
+
+Hier word de LR uitgevoerd. De punt (.) betekent dat alle overige kolommen als voorspellers worden gebruikt.
+
+```{r, kansen}
+# 5. PREDICTIONS
+
+# Voorspel kansen op de testdata
+predicted_probabilities_all <- predict(
+  model_all,
+  newdata = test_data,
+  type = "response"
+)
+
+# Zet kansen om in classificaties
+predicted_classes_all <- ifelse(
+  predicted_probabilities_all >= 0.5,
+  1,
+  0
+)
+
+predicted_classes_all <- factor(
+  predicted_classes_all,
+  levels = c(0, 1)
+)
+```
+
+Een voorspelde kans van 0,5 of hoger wordt ingedeeld als galstenen aanwezig. Een kans lager dan 0,5 wordt ingedeeld als geen galstenen.
+
+
+```{r, model evalueren}
+# 6. MODEL EVALUATION
+
+# Confusion matrix
+confusion_matrix_all <- table(
+  Actual = test_data$target,
+  Predicted = predicted_classes_all
+)
+
+print(confusion_matrix_all)
+
+# Accuracy
+accuracy_all <- mean(
+  predicted_classes_all == test_data$target
+)
+
+# Sensitivity
+sensitivity_all <- confusion_matrix_all["1", "1"] /
+  sum(confusion_matrix_all["1", ])
+
+# Specificity
+specificity_all <- confusion_matrix_all["0", "0"] /
+  sum(confusion_matrix_all["0", ])
+
+# Resultaten weergeven
+print(accuracy_all)
+print(sensitivity_all)
+print(specificity_all)
+```
+
+De confusion matrix laat zien hoeveel observaties het model goed en fout heeft ingedeeld. Accuracy geeft het percentage correcte voorspellingen weer.
+
+Prestatiemaat	  Volledig model	Reduced model
+Accuracy	      80,0%	          80,0%
+Sensitivity	    68,8%	          65,6%
+Specificity	    90,9%	          93,9%
+
+```{r, odds}
+# Odds Ratios
+exp(coef(model_all))
+```
+
+De odds ratios geven aan hoe de odds op de aanwezigheid van galstenen samenhangen met een verandering in een voorspeller, waarbij de andere voorspellers constant worden gehouden.
+

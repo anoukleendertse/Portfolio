@@ -1,5 +1,9 @@
 # Project vrije opdracht {-}
 
-Voor mijn project ga ik machine learning leren en ik heb voor Logistic regression gekozen. Ik ga LR toepassen, eerst op de dataset van Wisconson om het in te stellen en daarna op een onbekende dataset.
+Voor mijn project ga ik machine learning leren. Ik heb voor Logistic regression gekozen. 
 
-Hiervoor moet ik eerst Logistic regression leren te gebruiken vandaar dat ik alvast een begin heb gemaakt voor de code ervan. Zie daarvoor Rmd bestand: 'logistic_regression_leren_kopie.Rmd'. Een kopie hiervan staat in de map bookdown_portfolio.
+Hiervoor ga ik me eerst goed verdiepen in wat Logistic regression (LR) inhoud en hoe het werkt. Dit zodat ik het zelf kan gaan toepassen op een dataset. Er wordt gebruikgemaakt van de Gallstone-dataset. Met behulp van Logistic Regression wordt een model getraind om op basis van verschillende kenmerken te voorspellen of iemand wel of geen galstenen heeft. Vervolgens wordt het model getest met aparte testdata om te onderzoeken hoe nauwkeurig het model deze twee categorieën kan onderscheiden. Er word een 80%/20% ratio gebruikt.
+
+*Onderzoeksvraag:* Hoe goed kan een Logistic Regression-model in R voorspellen of iemand galstenen heeft op basis van verschillende kenmerken in de Gallstone-dataset?
+
+
