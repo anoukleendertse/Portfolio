@@ -2,8 +2,53 @@
 
 Voor mijn project ga ik machine learning leren. Ik heb voor Logistic regression gekozen. 
 
-Hiervoor ga ik me eerst goed verdiepen in wat Logistic regression (LR) inhoud en hoe het werkt. Dit zodat ik het zelf kan gaan toepassen op een dataset. Er wordt gebruikgemaakt van de Gallstone-dataset. Met behulp van Logistic Regression wordt een model getraind om op basis van verschillende kenmerken te voorspellen of iemand wel of geen galstenen heeft. Vervolgens wordt het model getest met aparte testdata om te onderzoeken hoe nauwkeurig het model deze twee categorieën kan onderscheiden. Er word een 80%/20% ratio gebruikt.
+Hiervoor ga ik me eerst goed verdiepen in wat Logistic regression (LR) inhoud en hoe het werkt. Dit zodat ik het zelf kan gaan toepassen op een dataset. Er wordt gebruikgemaakt van de Gallstone-dataset, zie (https://archive.ics.uci.edu/dataset/1150/gallstone1?). Met behulp van Logistic Regression wordt een model getraind om op basis van verschillende kenmerken te voorspellen of iemand wel of geen galstenen heeft. Vervolgens wordt het model getest met aparte testdata om te onderzoeken hoe nauwkeurig het model deze twee categorieën kan onderscheiden. Er word een 80%/20% ratio gebruikt.
 
 *Onderzoeksvraag:* Hoe goed kan een Logistic Regression-model in R voorspellen of iemand galstenen heeft op basis van verschillende kenmerken in de Gallstone-dataset?
+
+Doormidddel van een verslag ga ik progressie weergeven. Maar voordat ik begin met het leren van LR en het eerste Rmarkdown script ga schijven staat hieronder een tijdschema met een overzicht van hoeveel tijd ik aan elk onderdeel wil gaan besteden weergegeven.
+
+```{r, echo=FALSE}
+library(ggplot2)
+
+# Tijdsplanning van het onderzoek
+planning <- data.frame(
+  Onderdeel = c(
+    "Onderzoeksvraag formuleren",
+    "Leren/Onderzoek ontwerpen",
+    "Gegevens verzamelen",
+    "Gegevens analyseren",
+    "Code schijven",
+    "Resultaten rapporteren",
+    "conclusie geven"
+  ),
+  Uren = c(1, 8, 6, 6, 6, 3, 2)
+)
+
+# Controle totaal aantal uren
+sum(planning$Uren)
+
+# Tijdschema maken
+ggplot(planning, aes(
+  x = factor(Onderdeel, levels = rev(Onderdeel)),
+  y = Uren
+)) +
+  geom_col(fill = "steelblue") +
+  coord_flip() +
+  scale_y_continuous(
+    breaks = seq(0, 10, by = 1)
+  ) +
+  labs(
+    title = "Tijdsplanning onderzoek",
+    subtitle = "Totale beschikbare tijd: 32 uur",
+    x = "Onderzoeksfasen",
+    y = "Aantal uren"
+  ) +
+  theme_minimal()
+```
+
+
+
+
 
 
