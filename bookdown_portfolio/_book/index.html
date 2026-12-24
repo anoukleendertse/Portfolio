@@ -51,8 +51,75 @@
 <link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
 <link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
 <script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+<script src="libs/kePrint-0.0.1/kePrint.js"></script>
+<link href="libs/lightable-0.0.1/lightable.css" rel="stylesheet" />
 
 
+<style type="text/css">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
 
 <style type="text/css">
   
@@ -81,6 +148,7 @@ div.csl-indent {
 }
 </style>
 
+<link rel="stylesheet" href="style.css" type="text/css" />
 </head>
 
 <body>
@@ -116,33 +184,27 @@ div.csl-indent {
 <li class="chapter" data-level="" data-path="project-vrije-opdracht.html"><a href="project-vrije-opdracht.html"><i class="fa fa-check"></i>Project vrije opdracht</a></li>
 <li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html"><i class="fa fa-check"></i>Datastructuur</a>
 <ul>
-<li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html#a"><i class="fa fa-check"></i>3a</a></li>
-<li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html#b"><i class="fa fa-check"></i>3b</a></li>
+<li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html#toepassing-van-data-management-op-de-rna-seq-opdracht"><i class="fa fa-check"></i>Toepassing van data management op de RNA-seq-opdracht</a></li>
+<li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html#toepassing-van-data-management-op-het-portfolio"><i class="fa fa-check"></i>Toepassing van data management op het portfolio</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html"><i class="fa fa-check"></i>Reproducible-science</a>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html"><i class="fa fa-check"></i>Reproduceerbare wetenschap</a>
 <ul>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#a-1"><i class="fa fa-check"></i>4a</a>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html#reproduceren-en-normaliseren-van-experimentele-data"><i class="fa fa-check"></i>Reproduceren en normaliseren van experimentele data</a></li>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html#beoordeling-van-de-reproduceerbaarheid-van-een-wetenschappelijk-artikel"><i class="fa fa-check"></i>Beoordeling van de reproduceerbaarheid van een wetenschappelijk artikel</a>
 <ul>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#het-nut-van-de-controles-en-wat-ze-zijn"><i class="fa fa-check"></i>Het nut van de controles en wat ze zijn:</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#nut-van-normalisatie"><i class="fa fa-check"></i>Nut van normalisatie</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#stappenplan"><i class="fa fa-check"></i>Stappenplan:</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#bronnen"><i class="fa fa-check"></i>Bronnen</a></li>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html#beoordeling"><i class="fa fa-check"></i>Beoordeling</a></li>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html#r-code"><i class="fa fa-check"></i>R-code</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#b-1"><i class="fa fa-check"></i>4b</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#beoordeling"><i class="fa fa-check"></i>Beoordeling</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#r-code"><i class="fa fa-check"></i>R-code</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html"><i class="fa fa-check"></i>R-packages</a>
+<li class="chapter" data-level="" data-path="r-pakket-studenttools.html"><a href="r-pakket-studenttools.html"><i class="fa fa-check"></i>R-pakket ‘Studenttools’</a>
 <ul>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#mijn-uitgevoerde-r-package-studenttools"><i class="fa fa-check"></i>Mijn uitgevoerde R-package ‘studenttools’</a></li>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#r-scripten-met-functies"><i class="fa fa-check"></i>R scripten met functies</a></li>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#github"><i class="fa fa-check"></i>Github</a></li>
+<li class="chapter" data-level="" data-path="r-pakket-studenttools.html"><a href="r-pakket-studenttools.html#mijn-uitgevoerde-r-package-studenttools"><i class="fa fa-check"></i>Mijn uitgevoerde R-package ‘studenttools’</a></li>
+<li class="chapter" data-level="" data-path="r-pakket-studenttools.html"><a href="r-pakket-studenttools.html#r-scripten-met-functies"><i class="fa fa-check"></i>R scripten met functies</a></li>
+<li class="chapter" data-level="" data-path="r-pakket-studenttools.html"><a href="r-pakket-studenttools.html#github"><i class="fa fa-check"></i>Github</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="covid-report.html"><a href="covid-report.html"><i class="fa fa-check"></i>Covid report</a></li>
-<li class="chapter" data-level="" data-path="bronvermelding.html"><a href="bronvermelding.html"><i class="fa fa-check"></i>Bronvermelding</a>
-<ul>
-<li class="chapter" data-level="" data-path="bronvermelding.html"><a href="bronvermelding.html#referenties"><i class="fa fa-check"></i>Referenties</a></li>
-</ul></li>
+<li class="chapter" data-level="" data-path="geparametriseerd-covid-19-rapport.html"><a href="geparametriseerd-covid-19-rapport.html"><i class="fa fa-check"></i>Geparametriseerd COVID-19-rapport</a></li>
+<li class="chapter" data-level="" data-path="project-introduction-with-references.html"><a href="project-introduction-with-references.html"><i class="fa fa-check"></i>Project Introduction with References</a></li>
+<li class="chapter" data-level="" data-path="referenties.html"><a href="referenties.html"><i class="fa fa-check"></i>Referenties</a></li>
 </ul>
 
       </nav>
@@ -162,13 +224,104 @@ div.csl-indent {
             <section class="normal" id="section-">
 <!--bookdown:title:end-->
 <!--bookdown:title:start-->
-<div id="portfolio" class="section level1 unnumbered hasAnchor">
+<div id="portfolio" class="section level1 unnumbered hasAnchor cover">
 <h1>Portfolio<a href="index.html#portfolio" class="anchor-section" aria-label="Anchor link to header"></a></h1>
-<p>Welkom bij mijn portfolio!
-In dit portfolio vind je meer informatie over mijn opleiding,
-vaardigheden en projecten. Er staan in totaal 8 onderdelen in mijn portfolio. Ieder onderdeel laat een andere vaardigheid zien. Sommige delen, zoals mijn <em>cv</em>, <em>future</em> goals en <em>bronvermelding</em> zijn in het engels, omdat ik deze ook in de toekomst wil kunnen gebruiken en Engels een veelgebruikte taal is binnen dit vakgebied. De bronvermelding is ook in het Engels, omdat deze moet aansluiten bij mijn engelstalige project.</p>
-
+<div class="subtitle">
+<p>ANOUK LEENDERTSE | BIOLOGY AND MEDICAL LABORATORY RESEARCH</p>
 </div>
+</div>
+<p>Welkom bij mijn portfolio!</p>
+<p>In dit portfolio vind je meer informatie over mijn opleiding,
+vaardigheden en projecten. Er staan in totaal 9 onderdelen in mijn portfolio. Ieder onderdeel laat een andere vaardigheid zien.</p>
+<p>Mijn interesse ligt voornamelijk bij de combinatie van biologie, data science en data-analyse. Dit komt onder andere terug in de projecten en opdrachten die ik tijdens mijn opleiding heb uitgevoerd en zie je ook terug in dit portfolio.</p>
+<p>Sommige delen, zoals mijn <em>cv</em>, <em>future goals</em> en <em>Project Introduction with References</em> zijn in het engels, omdat ik deze ook in de toekomst wil kunnen gebruiken en Engels een veelgebruikte taal is binnen dit vakgebied. De <em>Project Introduction</em> is ook in het Engels, omdat deze moet aansluiten bij mijn engelstalige project.</p>
+<table class="table table-hover table-condensed" style>
+<thead>
+<tr>
+<th style="text-align:center;font-weight: bold;color: white !important;background-color: rgba(52, 73, 94, 1) !important;">
+NR.
+</th>
+<th style="text-align:left;font-weight: bold;color: white !important;background-color: rgba(52, 73, 94, 1) !important;">
+ONDERDEEL
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+01
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+Curriculum Vitae
+</td>
+</tr>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+02
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+Future Goals
+</td>
+</tr>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+03
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+Vrije opdracht
+</td>
+</tr>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+04
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+Datastructuur
+</td>
+</tr>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+05
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+Reproduceerbare wetenschap
+</td>
+</tr>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+06
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+R-pakket
+</td>
+</tr>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+07
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+Geparametriseerd COVID-19-rapport
+</td>
+</tr>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+08
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+Project Introduction with References
+</td>
+</tr>
+<tr>
+<td style="text-align:center;padding: 12px; border-bottom: 1px solid #DCE5EF;width: 15%; font-weight: bold;color: rgba(82, 111, 141, 1) !important;">
+09
+</td>
+<td style="text-align:left;padding: 12px; border-bottom: 1px solid #DCE5EF;">
+Referenties
+</td>
+</tr>
+</tbody>
+</table>
+
             </section>
 
           </div>

@@ -1,7 +1,7 @@
 # Datastructuur {-}
 
-### 3a {-}
-```{r screenshot, echo=FALSE, out.width="30%", fig.align="left", fig.cap="Screenschot van de dir tree van de formatieve opdracht."}
+### Toepassing van data management op de RNA-seq-opdracht {-}
+```{r screenshot, echo=FALSE, out.width="60%", fig.align="left", fig.cap="Screenschot van de dir tree van de formatieve opdracht."}
 knitr::include_graphics("images/dir_tree_opdr3a.png")
 ```
 Hier heb ik de mapjes en datasets van de formatieve opdracht nagebootst en op de manier van 'Guerilla Analytics regels voor data management' gedaan. 
@@ -17,22 +17,25 @@ Hier zijn nog een keer de regels voor Guerilla Analytics waar ik mij aan gehoude
 7. In code, use relative paths (here::here etc)
 8. Use one R project per project (in RStudio -> RStudio Project) Don’t work outside of projects, and don’t reuse projects for other stuff.
 
-Elke dataset staat in zijn eigen supfolder. De README, dus informatie over de data, staat in dezelfde map als de data. De file namen zijn niet veranderd net als de data erin. En als laatst is er 1 R project gebruikt per project, er is in dit geval maar 1 project. Ook zijn ben in niet te diep in de folders gaan zitten, max 3 lagen.
+Elke dataset staat in zijn eigen supfolder. De README, dus informatie over de data, staat in dezelfde map als de data. De file namen zijn niet veranderd net als de data erin. En als laatst is er 1-R project gebruikt per project, er is in dit geval maar een project. Ook ben ik niet te diep in de folders gaan zitten, max 3 lagen.
 
+#### Readme {-}
 
-```{r screenshot2, echo=FALSE, out.width="30%", fig.align="left", fig.cap=" Screenschot van de README van de formatieve opdracht."}
+```{r screenshot2, echo=FALSE, out.width="60%", fig.align="left", fig.cap=" Screenschot van de README van de formatieve opdracht."}
 knitr::include_graphics("images/README_screenshot_opdr3a.png")
 ```
 
 Hierboven zie je de readme van de eerste map (daur2_formatieve_opdr_folderstructuur). Je ziet hier duidelijk en snel waar de data over gaat en het is andig om te hebben als anderen ook naar jouw data moeten kijken. Zo hebben ze een kleine samenvatting voordat ze beginnen.
 
-### 3b {-}
+### Toepassing van data management op het portfolio {-}
 
-```{r screenshot4, echo=FALSE, out.width="30%", fig.align="left", fig.cap="Screenschot van de dir tree van mijn bookdown."}
+```{r screenshot4, echo=FALSE, out.width="60%", fig.align="left", fig.cap="Screenschot van de dir tree van mijn bookdown."}
 knitr::include_graphics("images/Dir_tree_bookdown.png")
 ```
 
-Hierboven in figuur 3 zie je de structuur van mijn bookdown. Ik heb ervoor gekozen om de Rmd bestanden zo te noemen dat ze netjes op volgoorde staan en heb verschillende mapen aangemaakt voor foto's en data. Ook een README staat in deze hoofdmap. Het is wel een beetje moeilijk om je bookdown helemaal via de regels van Guerilla Analytics te maken. Er zijn namelijk voor je portfolio verschillende opdrachten, waar je officieel verschillende projecten voor moet aanmaken, die je moet doen. Ook kan je niet zomaar alle Rmd bestanden in 1 map zetten, omdat ze in de hoofdfolder moeten staan voor je bookdown. Maar ik heb het zo overzichtelijk mogenlijk gedaan.
+Hierboven in figuur 3 zie je de structuur van mijn bookdown. Ik heb ervoor gekozen om de Rmd bestanden zo te noemen dat ze netjes op volgoorde staan en heb verschillende mapen aangemaakt voor foto's en data. Ook een README staat in deze hoofdmap. Het is wel een beetje moeilijk om je bookdown helemaal via de regels van Guerilla Analytics te maken. Er zijn namelijk voor je portfolio verschillende opdrachten, waar je officieel verschillende projecten voor moet aanmaken. Ook kan je niet zomaar alle Rmd bestanden in 1 map zetten, omdat ze in de hoofdfolder moeten staan voor je bookdown. Maar ik heb het zo overzichtelijk mogenlijk gedaan.
+
+#### Readme {-}
 
 ```{r, readme}
 readLines("../README.md")

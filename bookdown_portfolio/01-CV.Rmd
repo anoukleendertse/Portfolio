@@ -18,18 +18,32 @@ output:
 
 # Curriculum Vitae {-}
 
-```{r profile-picture, echo=FALSE, out.width="30%", fig.align="left"}
-knitr::include_graphics("images/profielfoto.jpg")
-```
-
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
 library(vitae)
 ```
 
+```{r cv-header, echo=FALSE, results='asis'}
+cat(
+  '<div class="cv-header">',
+
+  '<img src="images/profielfoto.jpg" class="cv-photo">',
+
+  '<div class="cv-info">',
+  '<h1>Anouk Leendertse</h1>',
+  '<p class="cv-subtitle">BIOLOGY & MEDICAL LABORATORY RESEARCH</p>',
+  '<p>Third-year student | Hogeschool Utrecht</p>',
+  '<p class="cv-interests">Bioinformatics · Data Science · Healthcare</p>',
+  '</div>',
+
+  '</div>'
+)
+```
+
+
 ## About me {-}
 
-My name is Anouk Leendertse, and I am a third-year Biology and Medical Laboratory Research student at Utrecht University of Applied Sciences, with a strong interest in *bioinformatics*, *genomics* and *medical diagnostics*. During my studies, I have gained experience in analysing biological data, working with R and using bioinformatics tools to investigate gene expression and genetic variation.
+I am a third-year Biology and Medical Laboratory Research student at Utrecht University of Applied Sciences, with a strong interest in *bioinformatics*, *genomics* and *medical diagnostics*. During my studies, I have gained experience in analysing biological data, working with R and using bioinformatics tools to investigate gene expression and genetic variation.
 
 The Software Developer Bioinformatics position at GenDx particularly interests me because it combines biology, genetics and software development in a medical context. I am interested in how software can support genetic testing and diagnostics, and would like to further develop my programming skills while applying my biological knowledge in practice.
 
@@ -39,28 +53,37 @@ This experience has shown me that I can adapt to new challenges and learn unfami
 
 ## Education {-}
 
-```{r, education}
+```{r education, echo=FALSE}
+library(knitr)
+library(kableExtra)
+
 education <- tibble::tribble(
   ~Degree, ~Year, ~Institution, ~Location,
   "Biology and Medical Laboratory Research",
   "2024 - Present",
   "Hogeschool Utrecht",
-  "Utrecht, The Netherlands"
-)
-
-knitr::kable(education)
-```
-
-```{r, leidsche rijn college}
-education2 <- tibble::tribble(
-  ~Degree, ~Year, ~Institution, ~Location,
+  "Utrecht, The Netherlands",
   "Havo diploma (N&G en N&T)",
   "2019 - 2024",
   "Leidsche Rijn College",
   "Utrecht, The Netherlands"
 )
 
-knitr::kable(education2)
+education %>%
+  kable(
+    format = "html",
+    col.names = c("Degree", "Year", "Institution", "Location"),
+    align = "l",
+    caption = "Education"
+  ) %>%
+  kable_styling(
+    bootstrap_options = c("striped", "hover", "condensed"),
+    full_width = TRUE,
+    position = "left"
+  ) %>%
+  row_spec(0, bold = TRUE, color = "white", background = "#34495E") %>%
+  row_spec(1, background = "#EAF0F6") %>%
+  row_spec(2, background = "#FFFFFF")
 ```
 
 

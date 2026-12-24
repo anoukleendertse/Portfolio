@@ -1,6 +1,6 @@
-# R-packages {-}
+# R-pakket 'Studenttools' {-}
 
-## Mijn uitgevoerde R-package 'studenttools' {-}
+## Mijn uitgevoerde R-pakket 'studenttools' {-}
 
 <iframe src="ruwe_data/studenttools.html"
         width="100%"
@@ -44,4 +44,4 @@
 
 ## Github {-}
 
-Voor de uitgebreide versie verzoek ik u graag om de github repo 'studenttools' te bekijken [anoukleendertseAnoukleendertseStudenttools2026].
+Voor de uitgebreide versie verzoek ik u graag om de github repo 'studenttools' te bekijken (https://github.com/anoukleendertse/studenttools) [@anoukleendertseAnoukleendertseStudenttools2026].

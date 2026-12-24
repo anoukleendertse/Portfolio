@@ -2,14 +2,73 @@
 author: "Anouk Leendertse"
 site: "bookdown::bookdown_site"
 bibliography: bibliography.bib
+css: style.css
 link-citations: true
 params:
   land: "Netherlands"
   jaar: 2021
   maanden: [ 1, 2, 3, 4, 5, 6 ]
 ---
+
+::: {.cover}
+
 # Portfolio {-}
 
+<div class="subtitle">
+  ANOUK LEENDERTSE | BIOLOGY AND MEDICAL LABORATORY RESEARCH
+</div>
+
+:::
+
 Welkom bij mijn portfolio!
+
 In dit portfolio vind je meer informatie over mijn opleiding,
-vaardigheden en projecten. Er staan in totaal 8 onderdelen in mijn portfolio. Ieder onderdeel laat een andere vaardigheid zien. Sommige delen, zoals mijn *cv*, *future* goals en *bronvermelding* zijn in het engels, omdat ik deze ook in de toekomst wil kunnen gebruiken en Engels een veelgebruikte taal is binnen dit vakgebied. De bronvermelding is ook in het Engels, omdat deze moet aansluiten bij mijn engelstalige project.
+vaardigheden en projecten. Er staan in totaal 9 onderdelen in mijn portfolio. Ieder onderdeel laat een andere vaardigheid zien.
+
+Mijn interesse ligt voornamelijk bij de combinatie van biologie, data science en data-analyse. Dit komt onder andere terug in de projecten en opdrachten die ik tijdens mijn opleiding heb uitgevoerd en zie je ook terug in dit portfolio.
+
+Sommige delen, zoals mijn *cv*, *future goals* en *Project Introduction with References* zijn in het engels, omdat ik deze ook in de toekomst wil kunnen gebruiken en Engels een veelgebruikte taal is binnen dit vakgebied. De *Project Introduction* is ook in het Engels, omdat deze moet aansluiten bij mijn engelstalige project.
+
+```{r portfolio-inhoud, echo=FALSE, results='asis', warning=FALSE}
+library(knitr)
+library(kableExtra)
+
+inhoud <- data.frame(
+  Nummer = sprintf("%02d", 1:9),
+  Onderdeel = c(
+    "Curriculum Vitae",
+    "Future Goals",
+    "Vrije opdracht",
+    "Datastructuur",
+    "Reproduceerbare wetenschap",
+    "R-pakket",
+    "Geparametriseerd COVID-19-rapport",
+    "Project Introduction with References",
+    "Referenties"
+  )
+)
+
+kable(
+  inhoud,
+  format = "html",
+  col.names = c("NR.", "ONDERDEEL"),
+  align = c("c", "l")
+) %>%
+  kable_styling(
+    bootstrap_options = c("hover", "condensed"),
+    full_width = TRUE,
+    position = "left"
+  ) %>%
+  row_spec(
+    0,
+    bold = TRUE,
+    color = "white",
+    background = "#34495E"
+  ) %>%
+  row_spec(
+    1:9,
+    extra_css = "padding: 12px; border-bottom: 1px solid #DCE5EF;"
+  ) %>%
+  column_spec(1, bold = TRUE, color = "#526F8D", width = "15%")
+```
+

@@ -1,4 +1,4 @@
-# Covid report {-}
+# Geparametriseerd COVID-19-rapport {-}
 
 Hieronder zie je een werkend geparametrizeerde Rmarkdown bestand in een filmpje met wat uitleg. Onder het filmpje zie je het daadwerkelijke bestand als je die wil doornemen. 
 
@@ -17,14 +17,18 @@ Dit rapport toont de COVID-19-gevallen en sterfgevallen in
 De geselecteerde maanden zijn: 
 `r paste(params$maanden, collapse = ", ")`.
 
-```{r, pakages}
+#### Packages laden {-}
+
+```{r, packages, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 
 # Packages laden
 library(tidyverse)
 library(lubridate)
 ```
 
-```{r, data ophalen}
+#### Data ophalen {-}
+
+```{r, data ophalen, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # COVID-19 dataset ophalen
 covid_data <- read.csv(
   "https://opendata.ecdc.europa.eu/covid19/nationalcasedeath_eueea_daily_ei/csv",
@@ -41,7 +45,9 @@ colnames(covid_data)
 str(covid_data)
 ```
 
-```{r, data filteren}
+#### Data filteren{-}
+
+```{r, data filteren, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # Data filteren op basis van parameters
 covid_filtered <- covid_data %>%
   filter(
@@ -61,7 +67,8 @@ covid_filtered <- covid_filtered %>%
   arrange(dateRep)
 ```
 
-```{r, van oud naar nieuw}
+
+```{r, van oud naar nieuw, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # Data sorteren op datum
 covid_filtered$dateRep <- as.Date(
   covid_filtered$dateRep,
@@ -82,7 +89,9 @@ head(covid_filtered$dateRep)
 range(covid_filtered$dateRep)
 ```
 
-```{r, lijngrafiek}
+#### Lijngrafiek {-}
+
+```{r, lijngrafiek, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # Grafiek aantal nieuwe COVID-19-gevallen
 ggplot(covid_filtered, aes(x = dateRep, y = cases)) +
   geom_line(color = "steelblue", linewidth = 0.8) +
@@ -106,7 +115,9 @@ ggplot(covid_filtered, aes(x = dateRep, y = cases)) +
   theme_minimal()
 ```
 
-```{r, lijngrafiek2}
+#### Lijngrafiek 2 {-}
+
+```{r, lijngrafiek2, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # Grafiek aantal COVID-19-gerelateerde sterfgevallen
 ggplot(covid_filtered, aes(x = dateRep, y = deaths)) +
   geom_line(color = "firebrick", linewidth = 0.8) +

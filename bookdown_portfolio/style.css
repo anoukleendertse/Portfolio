@@ -1,0 +1,78 @@
+.subtitle {
+  font-size: 9px;
+  color: #718096;
+  letter-spacing: 1.2px;
+  margin-top: -15px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+.cover {
+  background-image:
+    linear-gradient(
+      rgba(255,255,255,0.82),
+      rgba(255,255,255,0.82)
+    ),
+    url("images/voorpagina.webp");
+
+  background-size: cover;
+  background-position: center;
+  padding: 45px 30px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.subtitle {
+  font-size: 9px;
+  color: #718096;
+  letter-spacing: 1.2px;
+  margin-top: -15px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* CV header */
+.cv-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background-color: #EAF0F6;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+/* Profielfoto */
+.cv-photo {
+  width: 145px;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Naam */
+.cv-info h1 {
+  color: #263A53;
+  font-size: 30px;
+  margin-bottom: 8px;
+  margin-top: 0;
+}
+
+/* Opleiding */
+.cv-subtitle {
+  color: #718096;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* Overige gegevens */
+.cv-info p {
+  margin-bottom: 7px;
+  font-size: 14px;
+}
+
+/* Interesses */
+.cv-interests {
+  color: #526F8D;
+  font-weight: 500;
+}

@@ -13,4 +13,5 @@ rmd_files:
   - 06-R-package.Rmd
   - 07-covid-report.Rmd
   - 08-bronvermelding.Rmd
+  - 09-referenties.Rmd
 

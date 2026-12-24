@@ -1,3 +1,6 @@
+tab:education
 fig:screenshot
 fig:screenshot2
 fig:screenshot4
+tab:unnamed-chunk-2
+aanpassingen-voor-reproduceerbare-code

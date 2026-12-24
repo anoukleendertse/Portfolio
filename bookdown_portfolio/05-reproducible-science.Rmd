@@ -1,9 +1,9 @@
-# Reproducible-science {-}
+# Reproduceerbare wetenschap {-}
 
-Het artikel dat gekozen is voor de opdracht vin d je hier: [jingInfectivityFatalityInfluenza2025]
+Het artikel dat gekozen is voor de opdracht vind je hier: [@jingInfectivityFatalityInfluenza2025]
 
-## 4a {-}
-```{r, inlezen}
+## Reproduceren en normaliseren van experimentele data {-}
+```{r, inlezen, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 library(readxl)
 library(tidyverse)
 library(ggplot2)
@@ -22,9 +22,11 @@ str(data)
 summary(data)
 ```
 
-kijk of as.factor nodig is en als de concentratie als tekst is ingelezen, moet je deze eerst omzetten naar een numerieke variabele.
+Kijk of 'as.factor' nodig is en als de 'concentratie' als tekst is ingelezen, moet je deze eerst omzetten naar een numerieke variabele.
 
-```{r, scaterplot}
+#### Scatterplot van de oorspronkelijke data {-}
+
+```{r, scaterplot, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # een scaterplot om het aantal nakomelingen en concentratie van de chemicalien te zien
 
 ggplot(data %>% filter(compConcentration > 0), # van 0 waarden kan je geen log(10) doen vandaar deze aanpassing op de code
@@ -43,7 +45,9 @@ ggplot(data %>% filter(compConcentration > 0), # van 0 waarden kan je geen log(1
   theme_bw()
 ```
 
-```{r, normaliseren}
+#### Normaliseren van de data {-}
+
+```{r, normaliseren, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # Hier word de data genormaliseerd voor verdere analyse
 
 negative_mean <- data %>%
@@ -56,7 +60,9 @@ data <- data %>%
   mutate(normalizedData = RawData / negative_mean)
 ```
 
-```{r, scaterplot met lognormalisatie}
+#### Scatterplot van de genormaliseerde data {-}
+
+```{r, scaterplot met lognormalisatie, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # nu maak je hier ook een scaterplot van, dit is dan na de normalisatie
 
 ggplot(data %>% filter(compConcentration > 0),
@@ -75,8 +81,8 @@ ggplot(data %>% filter(compConcentration > 0),
   theme_bw()
 ```
 
-### Het nut van de controles en wat ze zijn: {-}
-```{r, controles}
+#### Het nut van de controles en wat ze zijn: {-}
+```{r, controles, echo=TRUE, results='hide', message=FALSE, warning=FALSE}
 # hier kunnen we kijken hoeveel controles we hebben en waar ze uit bestaan
 
 unique(data$expType)
@@ -90,21 +96,21 @@ data %>%
   )
 ```
 
-*Negatieve controle:*
+**Negatieve controle:**
 De negatieve controle bestaat uit S-medium zonder toegevoegde chemische stof. Dit is de referentie waarmee je kunt bepalen hoe de wormen zich normaal ontwikkelen.
 
-*Positieve controle:*
+**Positieve controle:**
 De positieve controle bestaat uit ethanol met een concentratie van 1,50. Deze controle wordt gebruikt om te controleren of het experiment een bekend effect kan aantonen.
 
-*Vehicle controle:*
+**Vehicle controle:**
 De vehicle controle bestaat uit ethanol met een concentratie van 0,50. Ethanol wordt hier gebruikt als oplosmiddel. Deze controle laat zien of het oplosmiddel zelf invloed heeft op de wormen.
 
-### Nut van normalisatie {-}
+#### Nut van normalisatie {-}
 Door de gegevens te normaliseren ten opzichte van de negatieve controle, kun je de resultaten gemakkelijker met elkaar vergelijken.
 De negatieve controle krijgt de waarde 1. Alle andere meetwaarden worden uitgedrukt als een verhouding ten opzichte van deze controle.
-Hierdoor kun je beter zien of een chemische stof zorgt voor een afname of toename van het aantal nakomelingen [Lesson4Reproducible].
+Hierdoor kun je beter zien of een chemische stof zorgt voor een afname of toename van het aantal nakomelingen [@Lesson4Reproducible].
 
-### Stappenplan: {-}
+#### Stappenplan: {-}
 1. Installeer en laad het package drc.
 2. Importeer de dataset en controleer de gegevens.
 3. Selecteer het chemicalie dat je wilt onderzoeken.
@@ -117,23 +123,25 @@ Hierdoor kun je beter zien of een chemische stof zorgt voor een afname of toenam
 10. Rapporteer de resultaten en eventuele onzekerheden
 11. Schrijf een deelconclusie
 
-## 4b {-}
+## Beoordeling van de reproduceerbaarheid van een wetenschappelijk artikel {-}
 
-*onderzoeksvraag:* We aim to compare influenza’s epidemiological characteristics between pre-pandemic and post-pandemic periods to inform public health responses [jingInfectivityFatalityInfluenza2025].
+#### Onderzoeksvraag {-}
 
-*Samenvatting van methode en resultaten:* 
+We aim to compare influenza’s epidemiological characteristics between pre-pandemic and post-pandemic periods to inform public health responses [@jingInfectivityFatalityInfluenza2025].
+
+#### Samenvatting van methode en resultaten: {-}
 
 *Methode:* 
 De onderzoekers in dit onderzoek maakte twee verschillende wiskundige modellen om de verspreiding en de sterfte van influenza te onderzoeken. Het eerste model verdeelt de bevolking in drie leftijdscatogorien: 0-17 jaar, 18-64 jaar en 65 jaar en ouder. Het tweede model onderzocht het verschil tussen influenza A en B.
 De onderzoekers gebruikte hierbij openbare Amerikaanse gegevens over influenza-ziekenhuisopnames, sterfte en ook besmittingen uit het seizoen 2016-2019 en 2022-2024. 
-Doormiddel van statistische berekeningen en simulaties schatten ze de overdrachts- en sterftecijfers [jingInfectivityFatalityInfluenza2025].
+Doormiddel van statistische berekeningen en simulaties schatten ze de overdrachts- en sterftecijfers [@jingInfectivityFatalityInfluenza2025].
 
 *Resultaten:* 
-Uit de zesultaten kwam dat de onderzoekers merkte dat de transmissiesnelheden van de griep bij volwassenen tijdelijk daalde tijdens de pandemie, maar binnen een jaar na het versoepelen van de NPI weer terugkeren naar het niveau van vóór de pandemie, terwijl de transmissie bij kinderen stabiel blijft. Het sterftecijfer voor alle leeftijden steeg tijdelijk tijdens de pandemie, waarschijnlijk door verstoringen in de gezondheidszorg, voordat het na de pandemie weer naar het normale niveau terugkeerde. De transmissie van Influenza A nam af tijdens de pandemie, maar herstelt zich daarna, terwijl Influenza B schommelende trends liet zien [jingInfectivityFatalityInfluenza2025].
+Uit de zesultaten kwam dat de onderzoekers merkte dat de transmissiesnelheden van de griep bij volwassenen tijdelijk daalde tijdens de pandemie, maar binnen een jaar na het versoepelen van de NPI weer terugkeren naar het niveau van vóór de pandemie, terwijl de transmissie bij kinderen stabiel blijft. Het sterftecijfer voor alle leeftijden steeg tijdelijk tijdens de pandemie, waarschijnlijk door verstoringen in de gezondheidszorg, voordat het na de pandemie weer naar het normale niveau terugkeerde. De transmissie van Influenza A nam af tijdens de pandemie, maar herstelt zich daarna, terwijl Influenza B schommelende trends liet zien [@jingInfectivityFatalityInfluenza2025].
 
-## Beoordeling {-}
+### Beoordeling {-}
 
-```{r, tabel van de beoordeling}
+```{r, echo=FALSE, message=FALSE, warning=FALSE}
 
 library(knitr)
 
@@ -181,18 +189,18 @@ kable(
 ```
 Het onderzoek voldoet dus aan de meeste transparantiecriteria's.
 
-## R-code {-}
+### R-code {-}
 
 Voor de R-code begrijpen er uitwerken is een ander artikel gekozen, omdat het artikel hierboven niet in R gewerkt heeft.
 
-Het artikel kan je hier vinden: [kontowiczStochasticCompartmentalModel2023]
+Het artikel kan je hier vinden: [@kontowiczStochasticCompartmentalModel2023]
 
-**Korte introductie:**
+#### Korte introductie {-}
 
 Het gaat over hoe influenza zich verspreidt binnen een varkenshouderij en tussen varkens en medewerkers. Met behulp van R wordt nagebootst hoe een virus zich door een populatie kan verspreiden. Verder gebruiken ze het welbekende SEIR-model voor hun onderzoek.
 De aangepaste data is te vinden in de ruwe_data folder, in mijn bookdown_portfolio folder.
 
-**Aanpassingen voor reproduceerbare code:**
+#### Aanpassingen voor reproduceerbare code: {-}
 
 Tijdens het uitvoeren van de originele R-code liep ik tegen enkele fouten aan bij het berekenen van de rapportagewaarden. Om de code correct uit te kunnen voeren en de resultaten reproduceerbaar te maken, heb ik de volgende aanpassingen gedaan.
 
@@ -222,6 +230,6 @@ Ook heb ik de bestaande regel filter(max_I != 0) geactiveerd. Deze regel stond o
 
 Als laatst heb ik de tussenliggende berekening summarise(min_t_peak = min(t_peak)) verwijderd. Deze berekening selecteerde namelijk alleen het vroegste piektijdstip over alle iteraties. Hierdoor zouden de mediaan en percentielen niet correct over de afzonderlijke simulaties worden berekend. In de aangepaste code worden deze statistieken rechtstreeks over alle individuele piektijden berekend.
 
-**Cijfer geven**
+#### Cijfer geven {-}
 
 De leesbaarheid van het onderzoek geeft ik een 4 en de reproduceerbaarheid een 3. De 3 geef ik, omdat ik best wat moest aanpassen aan de code en het dus niet in een keer kon runnen, maar de basis en ook gedeeltes van de code waren goed uitgelegd. De leesbaarheid geeft ik een 4, omdat het op zowel github als in het R bestand duidelijk te lezen was waar de code over ging en waar dingen stonden.

@@ -51,8 +51,75 @@
 <link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
 <link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
 <script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+<script src="libs/kePrint-0.0.1/kePrint.js"></script>
+<link href="libs/lightable-0.0.1/lightable.css" rel="stylesheet" />
 
 
+<style type="text/css">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
 
 <style type="text/css">
   
@@ -81,6 +148,7 @@ div.csl-indent {
 }
 </style>
 
+<link rel="stylesheet" href="style.css" type="text/css" />
 </head>
 
 <body>
@@ -116,33 +184,27 @@ div.csl-indent {
 <li class="chapter" data-level="" data-path="project-vrije-opdracht.html"><a href="project-vrije-opdracht.html"><i class="fa fa-check"></i>Project vrije opdracht</a></li>
 <li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html"><i class="fa fa-check"></i>Datastructuur</a>
 <ul>
-<li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html#a"><i class="fa fa-check"></i>3a</a></li>
-<li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html#b"><i class="fa fa-check"></i>3b</a></li>
+<li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html#toepassing-van-data-management-op-de-rna-seq-opdracht"><i class="fa fa-check"></i>Toepassing van data management op de RNA-seq-opdracht</a></li>
+<li class="chapter" data-level="" data-path="datastructuur.html"><a href="datastructuur.html#toepassing-van-data-management-op-het-portfolio"><i class="fa fa-check"></i>Toepassing van data management op het portfolio</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html"><i class="fa fa-check"></i>Reproducible-science</a>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html"><i class="fa fa-check"></i>Reproduceerbare wetenschap</a>
 <ul>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#a-1"><i class="fa fa-check"></i>4a</a>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html#reproduceren-en-normaliseren-van-experimentele-data"><i class="fa fa-check"></i>Reproduceren en normaliseren van experimentele data</a></li>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html#beoordeling-van-de-reproduceerbaarheid-van-een-wetenschappelijk-artikel"><i class="fa fa-check"></i>Beoordeling van de reproduceerbaarheid van een wetenschappelijk artikel</a>
 <ul>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#het-nut-van-de-controles-en-wat-ze-zijn"><i class="fa fa-check"></i>Het nut van de controles en wat ze zijn:</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#nut-van-normalisatie"><i class="fa fa-check"></i>Nut van normalisatie</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#stappenplan"><i class="fa fa-check"></i>Stappenplan:</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#bronnen"><i class="fa fa-check"></i>Bronnen</a></li>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html#beoordeling"><i class="fa fa-check"></i>Beoordeling</a></li>
+<li class="chapter" data-level="" data-path="reproduceerbare-wetenschap.html"><a href="reproduceerbare-wetenschap.html#r-code"><i class="fa fa-check"></i>R-code</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#b-1"><i class="fa fa-check"></i>4b</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#beoordeling"><i class="fa fa-check"></i>Beoordeling</a></li>
-<li class="chapter" data-level="" data-path="reproducible-science.html"><a href="reproducible-science.html#r-code"><i class="fa fa-check"></i>R-code</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html"><i class="fa fa-check"></i>R-packages</a>
+<li class="chapter" data-level="" data-path="r-pakket-studenttools.html"><a href="r-pakket-studenttools.html"><i class="fa fa-check"></i>R-pakket ‘Studenttools’</a>
 <ul>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#mijn-uitgevoerde-r-package-studenttools"><i class="fa fa-check"></i>Mijn uitgevoerde R-package ‘studenttools’</a></li>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#r-scripten-met-functies"><i class="fa fa-check"></i>R scripten met functies</a></li>
-<li class="chapter" data-level="" data-path="r-packages.html"><a href="r-packages.html#github"><i class="fa fa-check"></i>Github</a></li>
+<li class="chapter" data-level="" data-path="r-pakket-studenttools.html"><a href="r-pakket-studenttools.html#mijn-uitgevoerde-r-package-studenttools"><i class="fa fa-check"></i>Mijn uitgevoerde R-package ‘studenttools’</a></li>
+<li class="chapter" data-level="" data-path="r-pakket-studenttools.html"><a href="r-pakket-studenttools.html#r-scripten-met-functies"><i class="fa fa-check"></i>R scripten met functies</a></li>
+<li class="chapter" data-level="" data-path="r-pakket-studenttools.html"><a href="r-pakket-studenttools.html#github"><i class="fa fa-check"></i>Github</a></li>
 </ul></li>
-<li class="chapter" data-level="" data-path="covid-report.html"><a href="covid-report.html"><i class="fa fa-check"></i>Covid report</a></li>
-<li class="chapter" data-level="" data-path="bronvermelding.html"><a href="bronvermelding.html"><i class="fa fa-check"></i>Bronvermelding</a>
-<ul>
-<li class="chapter" data-level="" data-path="bronvermelding.html"><a href="bronvermelding.html#referenties"><i class="fa fa-check"></i>Referenties</a></li>
-</ul></li>
+<li class="chapter" data-level="" data-path="geparametriseerd-covid-19-rapport.html"><a href="geparametriseerd-covid-19-rapport.html"><i class="fa fa-check"></i>Geparametriseerd COVID-19-rapport</a></li>
+<li class="chapter" data-level="" data-path="project-introduction-with-references.html"><a href="project-introduction-with-references.html"><i class="fa fa-check"></i>Project Introduction with References</a></li>
+<li class="chapter" data-level="" data-path="referenties.html"><a href="referenties.html"><i class="fa fa-check"></i>Referenties</a></li>
 </ul>
 
       </nav>
@@ -164,34 +226,37 @@ div.csl-indent {
 <h1>Future goals<a href="future-goals.html#future-goals" class="anchor-section" aria-label="Anchor link to header"></a></h1>
 <div id="where-would-i-like-to-work-in-1-or-2-years-what-would-my-dream-job-look-like" class="section level3 unnumbered hasAnchor">
 <h3>1. Where would I like to work in 1 or 2 years? What would my dream job look like?<a href="future-goals.html#where-would-i-like-to-work-in-1-or-2-years-what-would-my-dream-job-look-like" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<p>In one or two years, I would like to work in a position where I can combine my background in biology with data science and healthcare. I am interested in opportunities within bioinformatics, genomics or healthcare data science, for example at a research institute, university, hospital or biotechnology company.</p>
-<p>My dream job would involve analysing biological and medical datasets, identifying patterns and interpreting results to answer scientific questions. I am also interested in gene expression analysis and machine learning, as well as analysing medical data to discover patterns and relationships related to the development and progression of diseases. I would enjoy working with large datasets and using programming languages such as R and Python to gain new insights into biological processes and human health.</p>
+<p>In one or two years, I would like to work in a position where I can combine my background in biology with data science, machine learning and healthcare. I am interested in opportunities within bioinformatics, genomics or healthcare data science, for example at a research institute, university, hospital or biotechnology company.</p>
+<p>My dream job would involve analysing biological and medical datasets, identifying patterns and interpreting results to answer scientific questions. I am particularly interested in using machine learning techniques to analyse medical data, develop predictive models and investigate relationships between different variables and the development and progression of diseases.</p>
+<p>I would enjoy working with large datasets and using programming languages such as R and Python to develop models and gain new insights into biological processes and human health. I find it interesting how machine learning can be used to recognise patterns in medical data and potentially contribute to medical research, disease detection and diagnosis.</p>
 </div>
 <div id="what-is-my-current-position-regarding-the-skills-needed-for-this-job-which-skills-do-i-already-have" class="section level3 unnumbered hasAnchor">
 <h3>2. What is my current position regarding the skills needed for this job? Which skills do I already have?<a href="future-goals.html#what-is-my-current-position-regarding-the-skills-needed-for-this-job-which-skills-do-i-already-have" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>I am currently a third-year student of Biology and Medical Laboratory Research at Hogeschool Utrecht. During my studies, I have discovered that my main interest lies in data science and data analysis rather than laboratory work.</p>
 <p>I have already gained experience with several skills that are relevant to my future career:</p>
 <ul>
-<li>R programming: Using R for data processing, analysis and visualisation.</li>
-<li>Gene expression analysis: Performing differential gene expression analysis and interpreting the results.</li>
-<li>Single-cell RNA sequencing: Independently analysing datasets using the Seurat package in R.</li>
-<li>Statistical analysis: Applying statistical methods to biological datasets.</li>
-<li>Data visualisation: Creating graphs and visualisations to present and communicate results.</li>
-<li>Microsoft Office: Working with programs such as Excel, Word and Teams.</li>
+<li><strong>R programming:</strong> Using R for data processing, analysis and visualisation.</li>
+<li><strong>Gene expression analysis:</strong> Performing differential gene expression analysis and interpreting the results.</li>
+<li><strong>Single-cell RNA sequencing:</strong> Independently analysing datasets using the Seurat package in R.</li>
+<li><strong>Statistical analysis:</strong> Applying statistical methods to biological datasets.</li>
+<li><strong>Data visualisation:</strong> Creating graphs and visualisations to present and communicate results.</li>
+<li><strong>Microsoft Office:</strong> Working with programs such as Excel, Word and Teams.</li>
 </ul>
-<p>In addition to my technical skills, my work experience has helped me develop communication, teamwork, problem-solving and independent working skills.
-Although I already have a good foundation in biological data analysis (R), I would like to further develop my programming skills, particularly in Python, as well as gain more experience with machine learning and larger biological and medical datasets.</p>
+<p>In addition to my technical skills, my work experience has helped me develop communication, teamwork, problem-solving and independent working skills.</p>
+<p>Although I already have a good foundation in biological data analysis using R, I would like to further develop my programming skills, particularly in Python. I would also like to gain more experience with machine learning and learn how to apply predictive models to biological and medical datasets.</p>
 </div>
 <div id="which-skills-would-i-still-need-or-like-to-learn" class="section level3 unnumbered hasAnchor">
 <h3>3. Which skills would I still need or like to learn?<a href="future-goals.html#which-skills-would-i-still-need-or-like-to-learn" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>To prepare myself for a future career in data science or bioinformatics, I would like to develop several additional skills:</p>
 <ul>
-<li><p>Python programming: expanding my programming knowledge beyond R.</p></li>
-<li><p>Machine learning: learning how to apply machine learning techniques to biological datasets.</p></li>
-<li><p>Advanced R programming: writing more efficient and reproducible code.</p></li>
-<li><p>Advanced bioinformatics: gaining more experience with complex biological</p></li>
+<li><strong>Machine learning:</strong> Learning how to apply machine learning techniques to biological and medical datasets.</li>
+<li><strong>Python programming:</strong> Expanding my programming knowledge beyond R.</li>
+<li><strong>Advanced R programming:</strong> Writing more efficient and reproducible code.</li>
+<li><strong>Advanced bioinformatics:</strong> Gaining more experience with complex biological datasets and computational analysis.</li>
 </ul>
-<p>I would particularly like to learn Python and machine learning because these skills could help me analyse larger and more complex datasets in the future.</p>
+<p>I would particularly like to develop my knowledge of machine learning because I see this as an important skill for my future career in healthcare data science or bioinformatics. Machine learning can be used to analyse medical datasets, identify patterns and develop predictive models that may contribute to medical research and healthcare.</p>
+<p>For this reason, I have chosen machine learning as the subject of my free assignment. More specifically, I want to learn how to apply logistic regression, a machine learning technique used for classification problems. I will apply this technique to medical data to investigate whether the presence of gallstones can be predicted based on different patient characteristics and clinical measurements.</p>
+<p>By working on this assignment, I want to gain practical experience in developing and evaluating a predictive model using R. This will help me build a foundation in machine learning and prepare me for a future position in which I can combine biology, data analysis and healthcare.</p>
 
 </div>
 </div>
