@@ -1,5 +1,7 @@
 # Reproducible-science {-}
 
+Het artikel dat gekozen is voor de opdracht vin d je hier: [jingInfectivityFatalityInfluenza2025]
+
 ## 4a {-}
 ```{r, inlezen}
 library(readxl)
@@ -100,7 +102,7 @@ De vehicle controle bestaat uit ethanol met een concentratie van 0,50. Ethanol w
 ### Nut van normalisatie {-}
 Door de gegevens te normaliseren ten opzichte van de negatieve controle, kun je de resultaten gemakkelijker met elkaar vergelijken.
 De negatieve controle krijgt de waarde 1. Alle andere meetwaarden worden uitgedrukt als een verhouding ten opzichte van deze controle.
-Hierdoor kun je beter zien of een chemische stof zorgt voor een afname of toename van het aantal nakomelingen.
+Hierdoor kun je beter zien of een chemische stof zorgt voor een afname of toename van het aantal nakomelingen [Lesson4Reproducible].
 
 ### Stappenplan: {-}
 1. Installeer en laad het package drc.
@@ -115,28 +117,19 @@ Hierdoor kun je beter zien of een chemische stof zorgt voor een afname of toenam
 10. Rapporteer de resultaten en eventuele onzekerheden
 11. Schrijf een deelconclusie
 
-### Bronnen {-}
-1. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0146021
-2. https://lesmaterialen.rstudio.hu.nl/workflows-reader/represintro.html
-3. OpenAI. (2026). ChatGPT (GPT-6) [Generatieve AI]. https://chatgpt.com/
-Voor het samenvatten en verduidelijken van de lesstof is gebruikgemaakt van ChatGPT (OpenAI, 2026).
-
 ## 4b {-}
 
-Jing, S., & Wang, H. (2025). Infectivity and fatality of influenza in pre- and post-COVID-19 pandemic year. PLOS Computational Biology, 21(7), e1013229.
-link: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013229
-
-*onderzoeksvraag:* 'We aim to compare influenza’s epidemiological characteristics between pre-pandemic and post-pandemic periods to inform public health responses.'
+*onderzoeksvraag:* We aim to compare influenza’s epidemiological characteristics between pre-pandemic and post-pandemic periods to inform public health responses [jingInfectivityFatalityInfluenza2025].
 
 *Samenvatting van methode en resultaten:* 
 
 *Methode:* 
 De onderzoekers in dit onderzoek maakte twee verschillende wiskundige modellen om de verspreiding en de sterfte van influenza te onderzoeken. Het eerste model verdeelt de bevolking in drie leftijdscatogorien: 0-17 jaar, 18-64 jaar en 65 jaar en ouder. Het tweede model onderzocht het verschil tussen influenza A en B.
 De onderzoekers gebruikte hierbij openbare Amerikaanse gegevens over influenza-ziekenhuisopnames, sterfte en ook besmittingen uit het seizoen 2016-2019 en 2022-2024. 
-Doormiddel van statistische berekeningen en simulaties schatten ze de overdrachts- en sterftecijfers.
+Doormiddel van statistische berekeningen en simulaties schatten ze de overdrachts- en sterftecijfers [jingInfectivityFatalityInfluenza2025].
 
 *Resultaten:* 
-Uit de zesultaten kwam dat de onderzoekers merkte dat de transmissiesnelheden van de griep bij volwassenen tijdelijk daalde tijdens de pandemie, maar binnen een jaar na het versoepelen van de NPI weer terugkeren naar het niveau van vóór de pandemie, terwijl de transmissie bij kinderen stabiel blijft. Het sterftecijfer voor alle leeftijden steeg tijdelijk tijdens de pandemie, waarschijnlijk door verstoringen in de gezondheidszorg, voordat het na de pandemie weer naar het normale niveau terugkeerde. De transmissie van Influenza A nam af tijdens de pandemie, maar herstelt zich daarna, terwijl Influenza B schommelende trends liet zien (Jing en Wang (2025)).
+Uit de zesultaten kwam dat de onderzoekers merkte dat de transmissiesnelheden van de griep bij volwassenen tijdelijk daalde tijdens de pandemie, maar binnen een jaar na het versoepelen van de NPI weer terugkeren naar het niveau van vóór de pandemie, terwijl de transmissie bij kinderen stabiel blijft. Het sterftecijfer voor alle leeftijden steeg tijdelijk tijdens de pandemie, waarschijnlijk door verstoringen in de gezondheidszorg, voordat het na de pandemie weer naar het normale niveau terugkeerde. De transmissie van Influenza A nam af tijdens de pandemie, maar herstelt zich daarna, terwijl Influenza B schommelende trends liet zien [jingInfectivityFatalityInfluenza2025].
 
 ## Beoordeling {-}
 
@@ -192,7 +185,7 @@ Het onderzoek voldoet dus aan de meeste transparantiecriteria's.
 
 Voor de R-code begrijpen er uitwerken is een ander artikel gekozen, omdat het artikel hierboven niet in R gewerkt heeft.
 
-Hier kan je het artikel vinden: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0278495
+Het artikel kan je hier vinden: [kontowiczStochasticCompartmentalModel2023]
 
 **Korte introductie:**
 

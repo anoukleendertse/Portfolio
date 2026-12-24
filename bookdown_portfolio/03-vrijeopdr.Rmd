@@ -2,11 +2,11 @@
 
 Voor mijn project ga ik machine learning leren. Ik heb voor Logistic regression gekozen. 
 
-Hiervoor ga ik me eerst goed verdiepen in wat Logistic regression (LR) inhoud en hoe het werkt. Dit zodat ik het zelf kan gaan toepassen op een dataset. Er wordt gebruikgemaakt van de Gallstone-dataset, zie (https://archive.ics.uci.edu/dataset/1150/gallstone1?). Met behulp van Logistic Regression wordt een model getraind om op basis van verschillende kenmerken te voorspellen of iemand wel of geen galstenen heeft. Vervolgens wordt het model getest met aparte testdata om te onderzoeken hoe nauwkeurig het model deze twee categorieën kan onderscheiden. Er word een 80%/20% ratio gebruikt.
+Hiervoor ga ik me eerst goed verdiepen in wat Logistic regression (LR) inhoud en hoe het werkt. Dit zodat ik het zelf kan gaan toepassen op een dataset. Dit word onder andere gedaan met behulp van de UCLA wetenschappelijk artikel [LogitRegressionData] Er wordt gebruikgemaakt van de Gallstone-dataset, zie [esenEarlyPredictionGallstone2024]. Met behulp van Logistic Regression wordt een model getraind om op basis van verschillende kenmerken te voorspellen of iemand wel of geen galstenen heeft. Vervolgens wordt het model getest met aparte testdata om te onderzoeken hoe nauwkeurig het model deze twee categorieën kan onderscheiden. Er word een 80%/20% ratio gebruikt.
 
 *Onderzoeksvraag:* Hoe goed kan een Logistic Regression-model in R voorspellen of iemand galstenen heeft op basis van verschillende kenmerken in de Gallstone-dataset?
 
-Doormidddel van een verslag ga ik progressie weergeven. Maar voordat ik begin met het leren van LR en het eerste Rmarkdown script ga schijven staat hieronder een tijdschema met een overzicht van hoeveel tijd ik aan elk onderdeel wil gaan besteden weergegeven.
+Doormidddel van een verslag ga ik mijn progressie weergeven. Maar voordat ik begin met het leren van LR en het eerste Rmarkdown script ga schijven, staat hieronder een tijdschema met een overzicht van hoeveel tijd ik aan elk onderdeel wil gaan besteden weergegeven.
 
 ```{r, echo=FALSE}
 library(ggplot2)
@@ -47,7 +47,7 @@ ggplot(planning, aes(
   theme_minimal()
 ```
 
-
+Voor het leren van LR begon ik eerst met kijken naar het wetenschappelijke artikel over breastcancer amongst women [zhuIntegratedApproachFeature2025]. Hier word namelijk doormiddel van LR, en nog veel andere machine learning technieken, gekeken of iemand borstkanker heeft of niet. Hieruit heb ik veel inspiratie gehaald, en dan vooral hoe ik mijn vrije opdracht wil vormgeven en welke machine learning techniek ik wil gaan onderzoeken/begrijpen. Hieruit kwam toen Logistic Regression (LR). Hierna ben ik op onderzoek uit gegaan om meer artikelen te vinden die LR uitleggen. Deze artikelen ben ik gaan doorlezen en met behulp van openAI heb ik meerdere Rmarkdown bestanden gemaakt [LogitRegressionData] [ritzDoseResponseAnalysisUsing2015]. Hieronder zie je twee Rmarkdown bestanden die ik stap voor stap ga doornemen. 
 
 
 
